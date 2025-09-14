@@ -1,0 +1,17 @@
+body {
+    background-color: gray;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+}
+
+.Posit {
+
+    background-color: rgb(226, 226, 11);
+    width: 300px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
