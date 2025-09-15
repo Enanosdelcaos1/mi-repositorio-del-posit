@@ -2,16 +2,21 @@ body {
     background-color: gray;
     display: grid;
     place-items: center;
-    min-height: 100vh;
+    height: 100dvh;
 }
 
-.Posit {
-
+main{
     background-color: rgb(226, 226, 11);
     width: 300px;
     height: 300px;
+
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+
+article.posit {
+    font-family: serif;
+    font-size: 1.2rem;
+    color: brown;
 }
